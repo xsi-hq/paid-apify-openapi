@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XSI-Ai paid Apify OpenAPI: run the 22 paid Apify Actors from an OpenAPI tool</title>
+<meta name="description" content="XSI-Ai OpenAPI description of the 22 public paid XSI-Ai Apify Actors. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com">
+<link rel="canonical" href="https://xsi-hq.github.io/paid-apify-openapi/">
+</head>
+<body>
+<main>
+<h1>XSI-Ai paid Apify OpenAPI</h1>
+<p>One OpenAPI 3.1 document that describes how to run the 22 public paid XSI-Ai Apify Actors. Made for AI agents and agent frameworks that turn OpenAPI operations into callable tools, and for buyers who import API descriptions into an API client.</p>
+<p><strong>The buyer uses their own Apify token and pays on Apify.</strong> No Base USDC wallet is required.</p>
+<p>Public site: <a href="https://xsi-ai.com">https://xsi-ai.com</a></p>
+<h2>The OpenAPI document</h2>
+<p><a href="openapi.json">https://xsi-hq.github.io/paid-apify-openapi/openapi.json</a> (OpenAPI 3.1.0, 22 POST operations, server <code>https://api.apify.com</code>)</p>
+<h2>How an AI agent uses it</h2>
+<ol>
+<li>Load <code>https://xsi-hq.github.io/paid-apify-openapi/openapi.json</code>. Each operation is named <code>run_&lt;slug&gt;</code>, for example <code>run_pdf_to_markdown</code>.</li>
+<li>Give the agent the buyer's own Apify token as <code>Authorization: Bearer &lt;token&gt;</code>. The token is never stored in this document.</li>
+<li>Call the operation with the example input included in the document, or with the buyer's own input. The call is <code>POST https://api.apify.com/v2/acts/xsi~&lt;slug&gt;/run-sync-get-dataset-items?maxTotalChargeUsd=1&amp;timeout=300</code> and returns the dataset items.</li>
+<li>Apify charges the run to the account that owns the token. <code>maxTotalChargeUsd=1</code> caps the charge of one run.</li>
+</ol>
+<h2>Example with curl</h2>
+<pre><code>curl -sS https://xsi-hq.github.io/paid-apify-openapi/openapi.json -o openapi.json
+curl --fail-with-body -sS -X POST \
+  "https://api.apify.com/v2/acts/xsi~pdf-to-markdown/run-sync-get-dataset-items?maxTotalChargeUsd=1&amp;timeout=300" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  --data '{&quot;urls&quot;:[&quot;https://arxiv.org/pdf/1706.03762&quot;],&quot;ocr&quot;:&quot;auto&quot;}'</code></pre>
+<p>Set <code>APIFY_TOKEN</code> to the buyer's own Apify token before running the second command. Running it starts a paid Apify run.</p>
+<h2>The 22 Actors</h2>
+<ul>
+<li><a href="https://apify.com/xsi/pdf-to-markdown"><code>pdf-to-markdown</code></a>: PDF to Markdown for AI &amp; RAG: Tables, OCR, Chunks</li>
+<li><a href="https://apify.com/xsi/sitemap-url-extractor"><code>sitemap-url-extractor</code></a>: Sitemap URL Extractor: All URLs, Lastmod &amp; Status</li>
+<li><a href="https://apify.com/xsi/ats-jobs-api"><code>ats-jobs-api</code></a>: Career Site Jobs API: Company Job Postings Feed</li>
+<li><a href="https://apify.com/xsi/tech-stack-detector"><code>tech-stack-detector</code></a>: Tech Stack Detector: BuiltWith &amp; Wappalyzer Alternative</li>
+<li><a href="https://apify.com/xsi/domain-rdap-checker"><code>domain-rdap-checker</code></a>: Domain Availability Checker: RDAP Lookup &amp; Expiry</li>
+<li><a href="https://apify.com/xsi/website-brand-kit"><code>website-brand-kit</code></a>: Website Brand Kit: Logo, Colors, Fonts &amp; Socials</li>
+<li><a href="https://apify.com/xsi/saas-pricing-page-extractor"><code>saas-pricing-page-extractor</code></a>: SaaS Pricing Page Extractor: Plans, Prices &amp; Limits to JSON</li>
+<li><a href="https://apify.com/xsi/official-company-registries"><code>official-company-registries</code></a>: Official Company Registries: France SIRENE + GLEIF LEI</li>
+<li><a href="https://apify.com/xsi/agent-readiness-audit"><code>agent-readiness-audit</code></a>: AI Agent &amp; AI Search Readiness Audit: llms.txt, Schema</li>
+<li><a href="https://apify.com/xsi/web-bot-auth-identity-monitor"><code>web-bot-auth-identity-monitor</code></a>: Web Bot Auth Monitor: JWKS, Agent Card, Key Health</li>
+<li><a href="https://apify.com/xsi/mcp-remote-conformance-interop-qa"><code>mcp-remote-conformance-interop-qa</code></a>: MCP Conformance &amp; Interop QA: Auth, Staging vs Prod</li>
+<li><a href="https://apify.com/xsi/erc8004-agent-registration-validator"><code>erc8004-agent-registration-validator</code></a>: ERC-8004 Agent Registration Validator</li>
+<li><a href="https://apify.com/xsi/agents-md-validator"><code>agents-md-validator</code></a>: AGENTS.md Validator: Coding-Agent Instructions QA</li>
+<li><a href="https://apify.com/xsi/agent-skills-discovery"><code>agent-skills-discovery</code></a>: Agent Skills Discovery: SKILL.md Index Finder</li>
+<li><a href="https://apify.com/xsi/mcp-server-card-validator"><code>mcp-server-card-validator</code></a>: MCP Server Card Validator: .well-known/mcp.json QA</li>
+<li><a href="https://apify.com/xsi/oauth-protected-resource-validator"><code>oauth-protected-resource-validator</code></a>: OAuth Protected Resource Validator for MCP (RFC 9728)</li>
+<li><a href="https://apify.com/xsi/c2pa-ai-disclosure-validator"><code>c2pa-ai-disclosure-validator</code></a>: C2PA &amp; AI Disclosure Validator: Credentials, IPTC, Diff</li>
+<li><a href="https://apify.com/xsi/x402-payment-requirements-verifier"><code>x402-payment-requirements-verifier</code></a>: x402 Payment Verifier: 402, Bazaar, Expected vs Observed</li>
+<li><a href="https://apify.com/xsi/agent-tool-schema-linter"><code>agent-tool-schema-linter</code></a>: Agent Tool Schema Linter: Strict, MCP, Anthropic, Gemini</li>
+<li><a href="https://apify.com/xsi/mcp-tool-change-monitor"><code>mcp-tool-change-monitor</code></a>: MCP Tool Change &amp; Agent Skills Security Monitor</li>
+<li><a href="https://apify.com/xsi/openapi-spec-finder-diff"><code>openapi-spec-finder-diff</code></a>: OpenAPI Spec Finder &amp; Breaking-Change Diff + Agent Tools</li>
+<li><a href="https://apify.com/xsi/federal-register-ecfr-for-agents"><code>federal-register-ecfr-for-agents</code></a>: Federal Register and eCFR for AI Agents</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li>Source: <a href="https://github.com/xsi-hq/paid-apify-openapi">https://github.com/xsi-hq/paid-apify-openapi</a></li>
+<li>Public catalog: <a href="https://xsi-hq.github.io/paid-apify-catalog/">https://xsi-hq.github.io/paid-apify-catalog/</a></li>
+<li>Apify profile: <a href="https://apify.com/xsi">https://apify.com/xsi</a></li>
+<li>Public site: <a href="https://xsi-ai.com">https://xsi-ai.com</a></li>
+</ul>
+</main>
+</body>
+</html>

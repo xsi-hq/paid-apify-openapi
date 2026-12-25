@@ -1,0 +1,4310 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "XSI-Ai paid Apify Actors",
+    "version": "1.0.0",
+    "summary": "OpenAPI description of the 22 public paid XSI-Ai Apify Actors, run on Apify with the buyer's own Apify token.",
+    "description": "XSI-Ai publishes 22 public paid Actors on Apify. This OpenAPI document describes how to run each of them with one HTTP POST to the Apify API. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. Load this document into an AI agent framework that turns OpenAPI operations into tools, or import it into an API client. Each operation carries a working example input. Public site: https://xsi-ai.com . Catalog: https://xsi-hq.github.io/paid-apify-catalog/",
+    "contact": {
+      "name": "XSI-Ai",
+      "url": "https://xsi-ai.com"
+    },
+    "license": {
+      "name": "MIT",
+      "identifier": "MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://api.apify.com",
+      "description": "Apify API. Runs are billed by Apify to the owner of the token used."
+    }
+  ],
+  "tags": [
+    {
+      "name": "pdf-to-markdown",
+      "description": "PDF to Markdown for AI & RAG: Tables, OCR, Chunks",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/pdf-to-markdown"
+      }
+    },
+    {
+      "name": "sitemap-url-extractor",
+      "description": "Sitemap URL Extractor: All URLs, Lastmod & Status",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/sitemap-url-extractor"
+      }
+    },
+    {
+      "name": "ats-jobs-api",
+      "description": "Career Site Jobs API: Company Job Postings Feed",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/ats-jobs-api"
+      }
+    },
+    {
+      "name": "tech-stack-detector",
+      "description": "Tech Stack Detector: BuiltWith & Wappalyzer Alternative",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/tech-stack-detector"
+      }
+    },
+    {
+      "name": "domain-rdap-checker",
+      "description": "Domain Availability Checker: RDAP Lookup & Expiry",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/domain-rdap-checker"
+      }
+    },
+    {
+      "name": "website-brand-kit",
+      "description": "Website Brand Kit: Logo, Colors, Fonts & Socials",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/website-brand-kit"
+      }
+    },
+    {
+      "name": "saas-pricing-page-extractor",
+      "description": "SaaS Pricing Page Extractor: Plans, Prices & Limits to JSON",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/saas-pricing-page-extractor"
+      }
+    },
+    {
+      "name": "official-company-registries",
+      "description": "Official Company Registries: France SIRENE + GLEIF LEI",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/official-company-registries"
+      }
+    },
+    {
+      "name": "agent-readiness-audit",
+      "description": "AI Agent & AI Search Readiness Audit: llms.txt, Schema",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/agent-readiness-audit"
+      }
+    },
+    {
+      "name": "web-bot-auth-identity-monitor",
+      "description": "Web Bot Auth Monitor: JWKS, Agent Card, Key Health",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/web-bot-auth-identity-monitor"
+      }
+    },
+    {
+      "name": "mcp-remote-conformance-interop-qa",
+      "description": "MCP Conformance & Interop QA: Auth, Staging vs Prod",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/mcp-remote-conformance-interop-qa"
+      }
+    },
+    {
+      "name": "erc8004-agent-registration-validator",
+      "description": "ERC-8004 Agent Registration Validator",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/erc8004-agent-registration-validator"
+      }
+    },
+    {
+      "name": "agents-md-validator",
+      "description": "AGENTS.md Validator: Coding-Agent Instructions QA",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/agents-md-validator"
+      }
+    },
+    {
+      "name": "agent-skills-discovery",
+      "description": "Agent Skills Discovery: SKILL.md Index Finder",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/agent-skills-discovery"
+      }
+    },
+    {
+      "name": "mcp-server-card-validator",
+      "description": "MCP Server Card Validator: .well-known/mcp.json QA",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/mcp-server-card-validator"
+      }
+    },
+    {
+      "name": "oauth-protected-resource-validator",
+      "description": "OAuth Protected Resource Validator for MCP (RFC 9728)",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/oauth-protected-resource-validator"
+      }
+    },
+    {
+      "name": "c2pa-ai-disclosure-validator",
+      "description": "C2PA & AI Disclosure Validator: Credentials, IPTC, Diff",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/c2pa-ai-disclosure-validator"
+      }
+    },
+    {
+      "name": "x402-payment-requirements-verifier",
+      "description": "x402 Payment Verifier: 402, Bazaar, Expected vs Observed",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/x402-payment-requirements-verifier"
+      }
+    },
+    {
+      "name": "agent-tool-schema-linter",
+      "description": "Agent Tool Schema Linter: Strict, MCP, Anthropic, Gemini",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/agent-tool-schema-linter"
+      }
+    },
+    {
+      "name": "mcp-tool-change-monitor",
+      "description": "MCP Tool Change & Agent Skills Security Monitor",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/mcp-tool-change-monitor"
+      }
+    },
+    {
+      "name": "openapi-spec-finder-diff",
+      "description": "OpenAPI Spec Finder & Breaking-Change Diff + Agent Tools",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/openapi-spec-finder-diff"
+      }
+    },
+    {
+      "name": "federal-register-ecfr-for-agents",
+      "description": "Federal Register and eCFR for AI Agents",
+      "externalDocs": {
+        "url": "https://apify.com/xsi/federal-register-ecfr-for-agents"
+      }
+    }
+  ],
+  "paths": {
+    "/v2/acts/xsi~pdf-to-markdown/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_pdf_to_markdown",
+        "summary": "Run PDF to Markdown for AI & RAG: Tables, OCR, Chunks",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/pdf-to-markdown synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/pdf-to-markdown/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "pdf-to-markdown"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/pdf-to-markdown"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PdfToMarkdownInput"
+              },
+              "example": {
+                "urls": [
+                  "https://arxiv.org/pdf/1706.03762"
+                ],
+                "ocr": "auto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~sitemap-url-extractor/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_sitemap_url_extractor",
+        "summary": "Run Sitemap URL Extractor: All URLs, Lastmod & Status",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/sitemap-url-extractor synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/sitemap-url-extractor/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "sitemap-url-extractor"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/sitemap-url-extractor"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SitemapUrlExtractorInput"
+              },
+              "example": {
+                "urls": [
+                  "docs.apify.com"
+                ],
+                "maxUrlsPerSite": 5000
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~ats-jobs-api/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_ats_jobs_api",
+        "summary": "Run Career Site Jobs API: Company Job Postings Feed",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/ats-jobs-api synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/ats-jobs-api/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "ats-jobs-api"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/ats-jobs-api"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AtsJobsApiInput"
+              },
+              "example": {
+                "companies": [
+                  "greenhouse:anthropic"
+                ],
+                "keywords": [
+                  "engineer"
+                ],
+                "maxJobsPerCompany": 10
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~tech-stack-detector/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_tech_stack_detector",
+        "summary": "Run Tech Stack Detector: BuiltWith & Wappalyzer Alternative",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/tech-stack-detector synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/tech-stack-detector/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "tech-stack-detector"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/tech-stack-detector"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TechStackDetectorInput"
+              },
+              "example": {
+                "urls": [
+                  "wordpress.org"
+                ],
+                "checkDns": true,
+                "minConfidence": 50
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~domain-rdap-checker/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_domain_rdap_checker",
+        "summary": "Run Domain Availability Checker: RDAP Lookup & Expiry",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/domain-rdap-checker synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/domain-rdap-checker/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "domain-rdap-checker"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/domain-rdap-checker"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DomainRdapCheckerInput"
+              },
+              "example": {
+                "domains": [
+                  "example.com"
+                ],
+                "checkDns": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~website-brand-kit/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_website_brand_kit",
+        "summary": "Run Website Brand Kit: Logo, Colors, Fonts & Socials",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/website-brand-kit synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/website-brand-kit/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "website-brand-kit"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/website-brand-kit"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WebsiteBrandKitInput"
+              },
+              "example": {
+                "urls": [
+                  "stripe.com"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~saas-pricing-page-extractor/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_saas_pricing_page_extractor",
+        "summary": "Run SaaS Pricing Page Extractor: Plans, Prices & Limits to JSON",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/saas-pricing-page-extractor synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/saas-pricing-page-extractor/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "saas-pricing-page-extractor"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/saas-pricing-page-extractor"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SaasPricingPageExtractorInput"
+              },
+              "example": {
+                "urls": [
+                  "https://www.getharvest.com/pricing"
+                ],
+                "discover": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~official-company-registries/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_official_company_registries",
+        "summary": "Run Official Company Registries: France SIRENE + GLEIF LEI",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/official-company-registries synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/official-company-registries/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "official-company-registries"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/official-company-registries"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OfficialCompanyRegistriesInput"
+              },
+              "example": {
+                "queries": [
+                  "130025265"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~agent-readiness-audit/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_agent_readiness_audit",
+        "summary": "Run AI Agent & AI Search Readiness Audit: llms.txt, Schema",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/agent-readiness-audit synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/agent-readiness-audit/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "agent-readiness-audit"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/agent-readiness-audit"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgentReadinessAuditInput"
+              },
+              "example": {
+                "urls": [
+                  "llmstxt.org"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~web-bot-auth-identity-monitor/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_web_bot_auth_identity_monitor",
+        "summary": "Run Web Bot Auth Monitor: JWKS, Agent Card, Key Health",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/web-bot-auth-identity-monitor synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/web-bot-auth-identity-monitor/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "web-bot-auth-identity-monitor"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/web-bot-auth-identity-monitor"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WebBotAuthIdentityMonitorInput"
+              },
+              "example": {
+                "domains": [
+                  "cloudflare.com"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~mcp-remote-conformance-interop-qa/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_mcp_remote_conformance_interop_qa",
+        "summary": "Run MCP Conformance & Interop QA: Auth, Staging vs Prod",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/mcp-remote-conformance-interop-qa synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/mcp-remote-conformance-interop-qa/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "mcp-remote-conformance-interop-qa"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/mcp-remote-conformance-interop-qa"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/McpRemoteConformanceInteropQaInput"
+              },
+              "example": {
+                "urls": [
+                  "https://mcp.deepwiki.com/mcp"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~erc8004-agent-registration-validator/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_erc8004_agent_registration_validator",
+        "summary": "Run ERC-8004 Agent Registration Validator",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/erc8004-agent-registration-validator synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/erc8004-agent-registration-validator/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "erc8004-agent-registration-validator"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/erc8004-agent-registration-validator"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Erc8004AgentRegistrationValidatorInput"
+              },
+              "example": {
+                "domains": [
+                  "onchainagentintel.io"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~agents-md-validator/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_agents_md_validator",
+        "summary": "Run AGENTS.md Validator: Coding-Agent Instructions QA",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/agents-md-validator synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/agents-md-validator/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "agents-md-validator"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/agents-md-validator"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgentsMdValidatorInput"
+              },
+              "example": {
+                "urls": [
+                  "https://raw.githubusercontent.com/vercel/next.js/canary/AGENTS.md"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~agent-skills-discovery/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_agent_skills_discovery",
+        "summary": "Run Agent Skills Discovery: SKILL.md Index Finder",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/agent-skills-discovery synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/agent-skills-discovery/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "agent-skills-discovery"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/agent-skills-discovery"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgentSkillsDiscoveryInput"
+              },
+              "example": {
+                "domains": [
+                  "modelcontextprotocol.io"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~mcp-server-card-validator/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_mcp_server_card_validator",
+        "summary": "Run MCP Server Card Validator: .well-known/mcp.json QA",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/mcp-server-card-validator synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/mcp-server-card-validator/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "mcp-server-card-validator"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/mcp-server-card-validator"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/McpServerCardValidatorInput"
+              },
+              "example": {
+                "domains": [
+                  "supabase.com"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~oauth-protected-resource-validator/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_oauth_protected_resource_validator",
+        "summary": "Run OAuth Protected Resource Validator for MCP (RFC 9728)",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/oauth-protected-resource-validator synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/oauth-protected-resource-validator/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "oauth-protected-resource-validator"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/oauth-protected-resource-validator"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OauthProtectedResourceValidatorInput"
+              },
+              "example": {
+                "domains": [
+                  "api.supabase.com"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~c2pa-ai-disclosure-validator/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_c2pa_ai_disclosure_validator",
+        "summary": "Run C2PA & AI Disclosure Validator: Credentials, IPTC, Diff",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/c2pa-ai-disclosure-validator synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/c2pa-ai-disclosure-validator/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "c2pa-ai-disclosure-validator"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/c2pa-ai-disclosure-validator"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/C2paAiDisclosureValidatorInput"
+              },
+              "example": {
+                "urls": [
+                  "https://example.com"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~x402-payment-requirements-verifier/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_x402_payment_requirements_verifier",
+        "summary": "Run x402 Payment Verifier: 402, Bazaar, Expected vs Observed",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/x402-payment-requirements-verifier synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/x402-payment-requirements-verifier/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "x402-payment-requirements-verifier"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/x402-payment-requirements-verifier"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/X402PaymentRequirementsVerifierInput"
+              },
+              "example": {
+                "urls": [
+                  "https://api.xsi-ai.com/v1/domain-rdap"
+                ],
+                "method": "GET"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~agent-tool-schema-linter/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_agent_tool_schema_linter",
+        "summary": "Run Agent Tool Schema Linter: Strict, MCP, Anthropic, Gemini",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/agent-tool-schema-linter synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/agent-tool-schema-linter/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "agent-tool-schema-linter"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/agent-tool-schema-linter"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgentToolSchemaLinterInput"
+              },
+              "example": {
+                "tools": [
+                  {
+                    "name": "search_docs",
+                    "description": "Search public documentation by query.",
+                    "inputSchema": {
+                      "type": "object",
+                      "properties": {
+                        "query": {
+                          "type": "string",
+                          "description": "Search query"
+                        }
+                      },
+                      "required": [
+                        "query"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~mcp-tool-change-monitor/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_mcp_tool_change_monitor",
+        "summary": "Run MCP Tool Change & Agent Skills Security Monitor",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/mcp-tool-change-monitor synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/mcp-tool-change-monitor/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "mcp-tool-change-monitor"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/mcp-tool-change-monitor"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/McpToolChangeMonitorInput"
+              },
+              "example": {
+                "mode": "skills",
+                "skillUrls": [
+                  "https://github.com/anthropics/skills/tree/main/skills/pdf"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~openapi-spec-finder-diff/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_openapi_spec_finder_diff",
+        "summary": "Run OpenAPI Spec Finder & Breaking-Change Diff + Agent Tools",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/openapi-spec-finder-diff synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/openapi-spec-finder-diff/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "openapi-spec-finder-diff"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/openapi-spec-finder-diff"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OpenapiSpecFinderDiffInput"
+              },
+              "example": {
+                "mode": "compare",
+                "baseSpec": "https://raw.githubusercontent.com/swagger-api/swagger-petstore/swagger-petstore-v3-1.0.3/src/main/resources/openapi.yaml",
+                "headSpec": "https://raw.githubusercontent.com/swagger-api/swagger-petstore/swagger-petstore-v3-1.0.29/src/main/resources/openapi.yaml",
+                "strict": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    },
+    "/v2/acts/xsi~federal-register-ecfr-for-agents/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "run_federal_register_ecfr_for_agents",
+        "summary": "Run Federal Register and eCFR for AI Agents",
+        "description": "Runs the paid Apify Actor https://apify.com/xsi/federal-register-ecfr-for-agents synchronously and returns its dataset items. The buyer uses their own Apify token (Authorization: Bearer) and pays on Apify. No Base USDC wallet is required. maxTotalChargeUsd caps what this run can charge on the buyer's Apify account (default here 1 USD). Product page: https://xsi-hq.github.io/paid-apify-catalog/federal-register-ecfr-for-agents/ . Public site: https://xsi-ai.com",
+        "tags": [
+          "federal-register-ecfr-for-agents"
+        ],
+        "security": [
+          {
+            "apifyToken": []
+          }
+        ],
+        "externalDocs": {
+          "description": "Actor on Apify",
+          "url": "https://apify.com/xsi/federal-register-ecfr-for-agents"
+        },
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "description": "Maximum amount in USD this run may charge on the buyer's Apify account.",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "default": 1
+            },
+            "example": 1
+          },
+          {
+            "name": "timeout",
+            "in": "query",
+            "required": false,
+            "description": "Maximum seconds to wait for the run to finish (Apify caps the synchronous wait at 300).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 300,
+              "default": 300
+            },
+            "example": 300
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FederalRegisterEcfrForAgentsInput"
+              },
+              "example": {
+                "action": "search_federal_register",
+                "query": "truth in lending",
+                "documentTypes": [
+                  "RULE"
+                ],
+                "publicationDateGte": "2026-01-01",
+                "maxRecords": 1,
+                "includeMarkdown": true,
+                "includeFullText": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "Dataset items produced by the Actor, as a JSON array.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input."
+          },
+          "401": {
+            "description": "Missing or invalid Apify token. Use the buyer's own Apify token."
+          },
+          "402": {
+            "description": "The buyer's Apify account cannot be charged for this run (for example insufficient Apify credit or a usage limit)."
+          },
+          "408": {
+            "description": "The run did not finish within the synchronous wait."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "apifyToken": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "The buyer's own Apify API token. Runs are paid on Apify by that account."
+      }
+    },
+    "schemas": {
+      "PdfToMarkdownInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "PDF URLs",
+            "type": "array",
+            "description": "Direct PDF links, or pages that point to a PDF (arXiv, journals with citation_pdf_url), Google Drive / Dropbox share links (public files) and GitHub file pages. Up to 1,000 per run.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "pages": {
+            "title": "Pages (optional)",
+            "type": "string",
+            "description": "Only convert these pages, e.g. \"1-5, 8, 10-\". Empty = all pages (up to \"Max pages per PDF\")."
+          },
+          "ocr": {
+            "title": "OCR for scanned pages",
+            "type": "string",
+            "description": "auto = only pages without a text layer (scans) are read with OCR ($0.005/page on the FREE plan; pages where OCR finds no text are free). off = never. always = OCR every page (for PDFs with a broken text layer).",
+            "enum": [
+              "auto",
+              "off",
+              "always"
+            ],
+            "default": "auto"
+          },
+          "ocrLanguages": {
+            "title": "OCR languages",
+            "type": "array",
+            "description": "Up to 3 of: eng, fra, deu, spa, ita, nld, por.",
+            "default": [
+              "eng"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "chunkSizeTokens": {
+            "title": "RAG chunk size (tokens)",
+            "type": "integer",
+            "description": "Approximate size of each chunk in \"chunks\" (1 token ≈ 4 characters). A new chunk starts at each heading; tables are never split. 0 = no chunks.",
+            "default": 800,
+            "minimum": 0,
+            "maximum": 8000
+          },
+          "chunkOverlapTokens": {
+            "title": "Chunk overlap (tokens)",
+            "type": "integer",
+            "description": "Text repeated from the end of the previous chunk (same section only).",
+            "default": 100,
+            "minimum": 0,
+            "maximum": 2000
+          },
+          "includePages": {
+            "title": "Per-page Markdown",
+            "type": "boolean",
+            "description": "Also return each page separately (page number, Markdown, OCR flag, links).",
+            "default": true
+          },
+          "includeText": {
+            "title": "Plain text too",
+            "type": "boolean",
+            "description": "Also return a plain-text version without Markdown symbols.",
+            "default": false
+          },
+          "includeLinks": {
+            "title": "Links",
+            "type": "boolean",
+            "description": "Return the web links found in the PDF.",
+            "default": true
+          },
+          "maxPagesPerPdf": {
+            "title": "Max pages per PDF",
+            "type": "integer",
+            "description": "Longer documents are cut here (cost control). The first 100 pages are included in the per-PDF price; each further started block of 100 pages costs $0.002.",
+            "default": 500,
+            "minimum": 1,
+            "maximum": 5000
+          },
+          "maxOcrPagesPerPdf": {
+            "title": "Max OCR pages per PDF",
+            "type": "integer",
+            "description": "Upper limit of scanned pages read per PDF (cost control).",
+            "default": 50,
+            "minimum": 0,
+            "maximum": 2000
+          },
+          "password": {
+            "title": "PDF password (optional)",
+            "type": "string",
+            "description": "For password-protected PDFs you are allowed to open. Used only to open the file in this run."
+          },
+          "maxFileSizeMb": {
+            "title": "Max file size (MB)",
+            "type": "integer",
+            "description": "Bigger files are skipped for free. Bigger files need more memory: give the run 2-4 GB for files over 50 MB.",
+            "default": 50,
+            "minimum": 1,
+            "maximum": 500
+          },
+          "maxConcurrency": {
+            "title": "Parallel PDFs",
+            "type": "integer",
+            "description": "How many PDFs are processed at the same time. Each PDF in parallel needs ~300 MB: keep 2 at 1 GB memory, raise memory before raising this.",
+            "default": 2,
+            "minimum": 1,
+            "maximum": 10
+          },
+          "requestTimeoutSecs": {
+            "title": "Download timeout (seconds)",
+            "type": "integer",
+            "description": "Give up on a download after this many seconds (free).",
+            "default": 120,
+            "minimum": 10,
+            "maximum": 600
+          },
+          "maxSecondsPerPdf": {
+            "title": "Time limit per PDF (seconds)",
+            "type": "integer",
+            "description": "Very long or heavy PDFs stop here and return the pages done so far (with a note).",
+            "default": 600,
+            "minimum": 30,
+            "maximum": 3600
+          },
+          "body": {
+            "title": "Body (JSON, optional)",
+            "type": "string",
+            "description": "Alternative input: the same JSON object as a string, e.g. {\"urls\":[\"https://arxiv.org/pdf/1706.03762\"]}."
+          },
+          "contentType": {
+            "title": "Content type (optional)",
+            "type": "string",
+            "description": "Ignored; accepted for API clients that send body + contentType."
+          }
+        },
+        "description": "PDF to Markdown for LLMs and RAG: give PDF URLs, get clean Markdown with headings, lists, tables, 2-column papers in reading order, headers/footers removed, page-cited chunks, metadata and links. OCR for scans.",
+        "title": "PDF to Markdown for AI & RAG: Tables, OCR, Chunks input",
+        "example": {
+          "urls": [
+            "https://arxiv.org/pdf/1706.03762"
+          ],
+          "ocr": "auto"
+        }
+      },
+      "SitemapUrlExtractorInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "Websites, sitemaps or robots.txt",
+            "type": "array",
+            "description": "A domain (example.com) finds the sitemaps itself (robots.txt, then the usual locations). You can also give a sitemap URL (…/sitemap.xml, .xml.gz, .txt, RSS/Atom feed) or a robots.txt URL. Up to 500 per run.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "maxUrlsPerSite": {
+            "title": "Max URLs per site",
+            "type": "integer",
+            "description": "Stops each site at this many URLs (cost control: 5,000 URLs = $1). Up to 1,000,000.",
+            "default": 5000,
+            "minimum": 1,
+            "maximum": 1000000
+          },
+          "checkStatus": {
+            "title": "Check status of every URL",
+            "type": "boolean",
+            "description": "Requests each URL (HEAD, then a tiny GET if the server refuses HEAD) and returns HTTP status, redirect target, X-Robots-Tag and an indexable flag. Paths disallowed by robots.txt are not requested. Priced $0.50/1,000 instead of $0.20/1,000.",
+            "default": false
+          },
+          "homepageLinksFallback": {
+            "title": "Home page links if no sitemap",
+            "type": "boolean",
+            "description": "Off by default. When a site has no readable sitemap, also return the same-site links of its home page, marked source = \"homepage_links\" (charged like any URL). The free no_sitemap row is always returned first. robots.txt is respected.",
+            "default": false
+          },
+          "includePatterns": {
+            "title": "Only keep URLs matching",
+            "type": "array",
+            "description": "Glob (* = anything), e.g. \"*/blog/*\", or a /regex/. A URL is kept if it matches at least one. Filtered URLs are free.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "excludePatterns": {
+            "title": "Drop URLs matching",
+            "type": "array",
+            "description": "Glob or /regex/, e.g. \"*/tag/*\", \"*?page=*\".",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lastmodSince": {
+            "title": "Only URLs modified since",
+            "type": "string",
+            "description": "A date (2025-01-31) or a period (\"7 days\", \"24 hours\", \"3 months\"). URLs without a lastmod are dropped when this is set. Child sitemaps whose own lastmod is older are skipped entirely (faster)."
+          },
+          "sameSiteOnly": {
+            "title": "Same site only",
+            "type": "boolean",
+            "description": "Drop URLs on other domains (subdomains of the site are kept).",
+            "default": true
+          },
+          "maxDepth": {
+            "title": "Max sitemap nesting depth",
+            "type": "integer",
+            "description": "Sitemap index → child sitemaps levels. Loops are detected anyway.",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 10
+          },
+          "maxSitemapsPerSite": {
+            "title": "Max sitemap files per site",
+            "type": "integer",
+            "default": 1000,
+            "minimum": 1,
+            "maximum": 20000,
+            "description": "Safety limit on the number of sitemap files read per site."
+          },
+          "maxSecondsPerSite": {
+            "title": "Time limit per site (s)",
+            "type": "integer",
+            "default": 900,
+            "minimum": 30,
+            "maximum": 7200,
+            "description": "A slow site never blocks the whole run: it stops at this limit and keeps what was found."
+          },
+          "requestTimeoutSecs": {
+            "title": "Timeout per request (s)",
+            "type": "integer",
+            "default": 30,
+            "minimum": 5,
+            "maximum": 120,
+            "description": "Per sitemap file (one retry on timeout, 429 or 5xx)."
+          },
+          "maxConcurrency": {
+            "title": "Sites in parallel",
+            "type": "integer",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 20,
+            "description": "How many sites are processed at the same time."
+          },
+          "statusConcurrency": {
+            "title": "Status checks in parallel per site",
+            "type": "integer",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 20,
+            "description": "Kept low on purpose to stay polite with the site."
+          },
+          "body": {
+            "title": "Body (wrapped JSON input)",
+            "type": "string",
+            "description": "Alternative wrapped input: a JSON string with the same fields as this form. Used only when urls is empty."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type of the wrapped body, e.g. application/json."
+          }
+        },
+        "description": "Extract every URL of a website from its sitemaps: robots.txt discovery, nested indexes, .gz, text, RSS/Atom, hreflang, images, news. Filter by path or lastmod. Optional live HTTP status check.",
+        "title": "Sitemap URL Extractor: All URLs, Lastmod & Status input",
+        "example": {
+          "urls": [
+            "docs.apify.com"
+          ],
+          "maxUrlsPerSite": 5000
+        }
+      },
+      "AtsJobsApiInput": {
+        "type": "object",
+        "properties": {
+          "companies": {
+            "title": "Companies (job-board links or slugs)",
+            "type": "array",
+            "description": "Career-site links (job-boards.greenhouse.io/anthropic, jobs.lever.co/palantir, jobs.ashbyhq.com/openai, apply.workable.com/huggingface), explicit 'ats:slug' (greenhouse:stripe, lever:palantir, lever-eu:acme, ashby:notion, workable:huggingface) or a bare slug (auto-detected; boards with open jobs win).",
+            "maxItems": 5000,
+            "items": {
+              "type": "string"
+            }
+          },
+          "companyPresets": {
+            "title": "Company presets",
+            "type": "array",
+            "description": "Add a curated list of boards, each checked against its public job-board API on 05/12/2026. Example: ai-labs-and-ai-apps.",
+            "items": {
+              "type": "string",
+              "enum": [
+                "ai-labs-and-ai-apps",
+                "developer-tools-and-saas",
+                "europe-ai"
+              ]
+            }
+          },
+          "keywords": {
+            "title": "Keywords (any)",
+            "type": "array",
+            "description": "Keep jobs whose title (or title and description, see below) contains at least one of these words or phrases. Whole-word match, accents ignored. Empty = every job.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "keywordScope": {
+            "title": "Search keywords in",
+            "type": "string",
+            "enum": [
+              "title",
+              "titleAndDescription"
+            ],
+            "default": "title",
+            "description": "Where your keywords are searched: only in the job title (precise) or also in the description (broad)."
+          },
+          "excludeKeywords": {
+            "title": "Exclude titles containing",
+            "type": "array",
+            "description": "Drop jobs whose title contains any of these (e.g. intern, senior, manager).",
+            "items": {
+              "type": "string"
+            }
+          },
+          "locations": {
+            "title": "Locations (any)",
+            "type": "array",
+            "description": "Keep jobs whose location contains one of these: city, region, country name or code (London, Germany, US, Remote).",
+            "items": {
+              "type": "string"
+            }
+          },
+          "remoteOnly": {
+            "title": "Remote jobs only",
+            "type": "boolean",
+            "default": false,
+            "description": "Keep only jobs marked remote by the employer (or with \"remote\" in the location)."
+          },
+          "workplaceTypes": {
+            "title": "Workplace type (any)",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "remote",
+                "hybrid",
+                "onsite"
+              ]
+            },
+            "description": "Jobs that do not state an arrangement are dropped when this is set."
+          },
+          "employmentTypes": {
+            "title": "Employment type (any)",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "full-time",
+                "part-time",
+                "contract",
+                "temporary",
+                "internship"
+              ]
+            },
+            "description": "Jobs without a stated type are dropped when this is set."
+          },
+          "departments": {
+            "title": "Departments / teams (any)",
+            "type": "array",
+            "description": "Keep jobs whose department or team contains one of these (Engineering, Research, Sales…).",
+            "items": {
+              "type": "string"
+            }
+          },
+          "postedWithinDays": {
+            "title": "Posted within the last N days",
+            "type": "integer",
+            "description": "0 = any date. Jobs without a posting date are kept.",
+            "default": 0,
+            "minimum": 0,
+            "maximum": 3650
+          },
+          "minSalary": {
+            "title": "Minimum salary (top of range)",
+            "type": "integer",
+            "description": "Keep only jobs with a published salary whose maximum is at least this amount (in the posting's currency and period). 0 = no salary filter.",
+            "default": 0,
+            "minimum": 0
+          },
+          "salaryCurrency": {
+            "title": "Salary currency",
+            "type": "string",
+            "description": "Optional 3-letter code (USD, EUR, GBP). Keeps jobs whose published salary is in this currency (jobs without salary are kept unless a minimum salary is set).",
+            "pattern": "^$|^[A-Za-z]{3}$"
+          },
+          "onlyNew": {
+            "title": "Only new jobs since the last run",
+            "type": "boolean",
+            "description": "Monitoring mode: jobs already delivered by a previous run with the same state store are skipped for free. A job that closed and reopened is delivered again with reopened=true. Example: schedule the Actor daily.",
+            "default": false
+          },
+          "stateStore": {
+            "title": "State store name",
+            "type": "string",
+            "description": "Named key-value store that remembers delivered job IDs, first and last seen dates and closed jobs (one per alert). Needs full permissions. Example: ats-alerts-london.",
+            "default": "ats-jobs-state",
+            "pattern": "^[a-zA-Z0-9-]{1,63}$"
+          },
+          "resetState": {
+            "title": "Forget previously seen jobs",
+            "type": "boolean",
+            "default": false,
+            "description": "With only-new mode: forget what earlier runs returned and start again."
+          },
+          "maxJobsPerCompany": {
+            "title": "Max jobs per company",
+            "type": "integer",
+            "default": 1000,
+            "minimum": 1,
+            "maximum": 100000,
+            "description": "Maximum number of job rows returned per company, newest first (1–100,000). One free company_status row per company is added on top, so the dataset can contain maxJobsPerCompany + 1 items per company; only job rows are charged. Lower it to cap the cost on large boards. Example: 10 for a quick test."
+          },
+          "maxJobs": {
+            "title": "Max jobs in total",
+            "type": "integer",
+            "default": 100000,
+            "minimum": 1,
+            "maximum": 1000000,
+            "description": "Hard stop for the run. Your Maximum cost per run is also respected exactly."
+          },
+          "includeDescription": {
+            "title": "Include the description",
+            "type": "boolean",
+            "default": true,
+            "description": "Adds the full job description as Markdown and plain text. Turn it off for smaller rows to process (the price is the same). Example: false for a headcount table."
+          },
+          "includeMarkdown": {
+            "title": "Include an agent-ready Markdown card",
+            "type": "boolean",
+            "description": "One 'markdown' field per job with the key facts on top, ready to paste into an LLM prompt or RAG index.",
+            "default": true
+          },
+          "maxDescriptionChars": {
+            "title": "Max description characters",
+            "type": "integer",
+            "description": "Truncate long descriptions to save tokens. 0 = full text.",
+            "default": 0,
+            "minimum": 0,
+            "maximum": 200000
+          },
+          "detectOrder": {
+            "title": "Auto-detection order (bare slugs)",
+            "type": "array",
+            "description": "ATS vendors tried for a bare slug. Default: greenhouse, lever, ashby, workable.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "maxConcurrency": {
+            "title": "Companies in parallel",
+            "type": "integer",
+            "default": 4,
+            "minimum": 1,
+            "maximum": 10,
+            "description": "Each job-board host is still called politely, one request at a time (Lever: 1 per second)."
+          },
+          "body": {
+            "title": "Body (JSON wrapper)",
+            "type": "string",
+            "description": "Optional JSON string wrapper, e.g. {\"companies\":[\"greenhouse:anthropic\"]}. Fields inside body take priority."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type of body, e.g. application/json."
+          }
+        },
+        "description": "Live jobs from company career sites (Greenhouse, Lever, Ashby, Workable): salary, remote, Markdown description, only-new alerts.",
+        "title": "Career Site Jobs API: Company Job Postings Feed input",
+        "example": {
+          "companies": [
+            "greenhouse:anthropic"
+          ],
+          "keywords": [
+            "engineer"
+          ],
+          "maxJobsPerCompany": 10
+        }
+      },
+      "TechStackDetectorInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "Websites",
+            "type": "array",
+            "description": "Domains (example.com) or full URLs. The home page (or the exact URL you give) is analysed. Up to 5,000 per run; duplicates and www. variants are removed for free.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "checkDns": {
+            "title": "Email provider & DNS",
+            "type": "boolean",
+            "description": "Reads public DNS records (MX, SPF, NS, TXT, DMARC) to return the email provider (Google Workspace, Microsoft 365…), email-sending tools (Mailchimp, SendGrid, HubSpot…), DNS host and verified SaaS (Atlassian, Meta, Stripe…). Included in the price.",
+            "default": true
+          },
+          "minConfidence": {
+            "title": "Minimum confidence (0-100)",
+            "type": "integer",
+            "description": "Hide detections below this confidence. Weak signals such as a generic CSS class name score 40 and are hidden by default.",
+            "default": 50,
+            "minimum": 0,
+            "maximum": 100
+          },
+          "onlyCategories": {
+            "title": "Only these categories (optional)",
+            "type": "array",
+            "description": "Keep only technologies in these categories, e.g. CMS, Ecommerce, Analytics, Advertising, CRM, Live chat, Payment processors, Marketing automation, CDN. Empty = everything.",
+            "default": [],
+            "items": {
+              "type": "string"
+            }
+          },
+          "includeEvidence": {
+            "title": "Include evidence",
+            "type": "boolean",
+            "description": "For each technology, show what matched (header, cookie, script URL, meta tag…). Useful to trust and audit the result.",
+            "default": true
+          },
+          "includeFeatures": {
+            "title": "Include generic web features",
+            "type": "boolean",
+            "description": "List generic features (HSTS, Open Graph, RSS, cart links, HTTP/3…) in a separate \"features\" field. They are never counted as technologies.",
+            "default": true
+          },
+          "maxConcurrency": {
+            "title": "Parallel websites",
+            "type": "integer",
+            "description": "How many websites are analysed at the same time.",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 50
+          },
+          "requestTimeoutSecs": {
+            "title": "Page timeout (seconds)",
+            "type": "integer",
+            "description": "Give up on a website after this many seconds (free).",
+            "default": 20,
+            "minimum": 5,
+            "maximum": 60
+          },
+          "body": {
+            "title": "Raw JSON body (API wrapper)",
+            "type": "string",
+            "description": "Optional: the same input as a JSON string, e.g. {\"urls\":[\"example.com\"]}. Accepted for API/example compatibility; takes priority over defaults."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Optional, ignored (example wrapper compatibility)."
+          }
+        },
+        "description": "Detect the tech stack of any website in bulk: 7,700+ technologies (CMS, ecommerce, analytics, ads, CRM, chat, payments, CDN, hosting) with versions and evidence, plus email provider, SPF tools and DNS host. A Wappalyzer/BuiltWith alternative.",
+        "title": "Tech Stack Detector: BuiltWith & Wappalyzer Alternative input",
+        "example": {
+          "urls": [
+            "wordpress.org"
+          ],
+          "checkDns": true,
+          "minConfidence": 50
+        }
+      },
+      "DomainRdapCheckerInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Domains",
+            "type": "array",
+            "description": "Domains to check, with or without a scheme (example.com, https://www.example.co.uk/path). Subdomains and a leading www. are reduced to the registrable domain (example.co.uk) for free. Up to 10,000 domains per run after generation and de-duplication.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "keywords": {
+            "title": "Keywords (optional generator)",
+            "type": "array",
+            "description": "Name labels to combine with the TLD list (acme + com → acme.com). Use this instead of, or together with, the domain list. Labels must not contain a dot.",
+            "default": [],
+            "items": {
+              "type": "string"
+            }
+          },
+          "tlds": {
+            "title": "TLDs for the generator",
+            "type": "array",
+            "description": "TLDs used with Keywords (com, .io, co.uk). Required when Keywords is not empty. TLDs without an official RDAP server are still checked via DNS: we can confirm they are registered, but we never mark them available without a registry RDAP answer.",
+            "default": [],
+            "items": {
+              "type": "string"
+            }
+          },
+          "checkDns": {
+            "title": "DNS fallback & nameservers",
+            "type": "boolean",
+            "description": "Look up public DNS (NS, SOA, A, AAAA) as a fallback when RDAP is missing, times out or is rate-limited, and to fill nameservers when the registry omits them. Included in the price. On a TLD with no official RDAP, a positive DNS answer is enough to mark the domain registered.",
+            "default": true
+          },
+          "includeDnsRecords": {
+            "title": "Include DNS record values",
+            "type": "boolean",
+            "description": "Add the resolved NS, SOA, A and AAAA values on each row. Same price. Off by default to keep the table compact.",
+            "default": false
+          },
+          "maxConcurrency": {
+            "title": "Parallel lookups",
+            "type": "integer",
+            "description": "How many domains are processed at the same time. Per-RDAP-server rate limits still apply on top of this.",
+            "default": 20,
+            "minimum": 1,
+            "maximum": 50
+          },
+          "requestsPerSecondPerServer": {
+            "title": "Max requests per second, per RDAP server",
+            "type": "integer",
+            "description": "Polite cap for each registry RDAP host. The Actor also honours Retry-After on HTTP 429 and backs off on 5xx. Lower this if a registry starts rate-limiting you.",
+            "default": 3,
+            "minimum": 1,
+            "maximum": 10
+          },
+          "requestTimeoutSecs": {
+            "title": "Per-request timeout (seconds)",
+            "type": "integer",
+            "description": "Give up on one RDAP or DNS lookup after this many seconds, then retry a few times. Still free if it never gets a definite answer.",
+            "default": 15,
+            "minimum": 5,
+            "maximum": 60
+          },
+          "body": {
+            "title": "Wrapped input (API clients)",
+            "type": "string",
+            "description": "Alternative wrapper used by some API clients: JSON string of the real input, e.g. {\"domains\":[\"example.com\"]}. Ignored when domains/keywords are given directly."
+          },
+          "contentType": {
+            "title": "Wrapper content type",
+            "type": "string",
+            "description": "Content type of the wrapped body, usually application/json."
+          }
+        },
+        "description": "Domain availability and expiry check from official registry RDAP (WHOIS successor, 1,200+ TLDs): available or registered, registrar, created/expiry dates, days to expiry, status codes, nameservers. Keyword × TLD generator, DNS fallback.",
+        "title": "Domain Availability Checker: RDAP Lookup & Expiry input",
+        "example": {
+          "domains": [
+            "example.com"
+          ],
+          "checkDns": true
+        }
+      },
+      "WebsiteBrandKitInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "Websites",
+            "type": "array",
+            "description": "Domains (example.com) or full URLs. The home page (or the exact URL you give) is read. Up to 5,000 per run; duplicates and www. variants are removed for free.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "includeStylesheets": {
+            "title": "Read linked stylesheets",
+            "type": "boolean",
+            "description": "Fetch up to 6 linked CSS files (and their @import) on the same public site to get CSS variables, a real colour palette and @font-face families. Included in the price.",
+            "default": true
+          },
+          "includeManifest": {
+            "title": "Read the web app manifest",
+            "type": "boolean",
+            "description": "Also read site.webmanifest / manifest.json for 192/512 icons, the short name and theme_color.",
+            "default": true
+          },
+          "verifyAssets": {
+            "title": "Verify logo and icon URLs",
+            "type": "boolean",
+            "description": "HEAD (GET fallback) the best logo and icon so broken links are dropped and the next candidate is used. Sample a PNG/SVG logo palette. Included in the price.",
+            "default": true
+          },
+          "downloadAssets": {
+            "title": "Store logo and icon files",
+            "type": "boolean",
+            "description": "Save the best logo and the best icon in this run's key-value store (original format: SVG, PNG, ICO…). Files last as long as the run's storage is kept on your Apify account. Included in the price.",
+            "default": false
+          },
+          "preferredSize": {
+            "title": "Preferred icon size (px)",
+            "type": "integer",
+            "description": "Pick the smallest icon at or above this size as bestIcon. 0 (default) picks the largest; SVG counts as largest because it scales.",
+            "default": 0,
+            "minimum": 0,
+            "maximum": 2048
+          },
+          "maxConcurrency": {
+            "title": "Parallel websites",
+            "type": "integer",
+            "description": "How many websites are read at the same time.",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 50
+          },
+          "requestTimeoutSecs": {
+            "title": "Page timeout (seconds)",
+            "type": "integer",
+            "description": "Give up on a website after this many seconds (free).",
+            "default": 20,
+            "minimum": 5,
+            "maximum": 60
+          },
+          "body": {
+            "title": "JSON body (alternative)",
+            "type": "string",
+            "description": "Alternative wrapper: JSON string like {\"urls\":[\"example.com\"]}. Direct fields take precedence via body merge."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Ignored; accepted for wrapper-style calls."
+          }
+        },
+        "description": "Get a company's brand kit from its website: logo (SVG/PNG), favicon and app icons, og:image, primary and secondary colors, fonts, company name, tagline and social profile links. Bulk, one row per site.",
+        "title": "Website Brand Kit: Logo, Colors, Fonts & Socials input",
+        "example": {
+          "urls": [
+            "stripe.com"
+          ]
+        }
+      },
+      "SaasPricingPageExtractorInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "Pricing pages or websites",
+            "type": "array",
+            "description": "Pricing page URLs (https://example.com/pricing) or just domains (example.com). For a domain or homepage the Actor looks for /pricing, /plans and a Pricing link on the homepage. Only public pages are fetched; robots.txt is respected.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "discover": {
+            "title": "Find the pricing page",
+            "type": "boolean",
+            "default": true,
+            "description": "When a URL is a homepage or not obviously a pricing page, try /pricing, /plans and a homepage \"Pricing\" link (a few extra free requests). Only one result per input URL is charged."
+          },
+          "acceptLanguage": {
+            "title": "Accept-Language",
+            "type": "string",
+            "default": "en",
+            "description": "Language preference sent to the site (e.g. en, fr, de). Currency and wording can depend on the site's own geo or language logic; the request always comes from the Apify data center, never through a proxy."
+          },
+          "maxPages": {
+            "title": "Max pages",
+            "type": "integer",
+            "default": 500,
+            "minimum": 1,
+            "maximum": 5000,
+            "description": "Upper limit of input URLs processed in one run (1–5,000). Also capped by your Maximum cost per run."
+          },
+          "maxConcurrency": {
+            "title": "Parallel requests",
+            "type": "integer",
+            "default": 4,
+            "minimum": 1,
+            "maximum": 10,
+            "description": "How many websites are processed in parallel (1–10). Requests to the same host are sent one at a time, 300 ms apart."
+          },
+          "timeoutSecs": {
+            "title": "Request timeout (seconds)",
+            "type": "integer",
+            "default": 20,
+            "minimum": 5,
+            "maximum": 60,
+            "description": "Maximum wait time for each page request, in seconds (5–60)."
+          },
+          "includeMarkdown": {
+            "title": "Add a Markdown summary",
+            "type": "boolean",
+            "default": true,
+            "description": "Add a compact Markdown comparison table per page, for LLM context windows and chat messages."
+          },
+          "body": {
+            "title": "JSON body (agent wrapper)",
+            "type": "string",
+            "description": "Alternative agent wrapper: a JSON string containing urls. Direct fields take priority."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "description": "Turn any public SaaS pricing page into stable JSON: plans, prices, currency, billing period, limits, free tier, trial, enterprise / contact-sales. Failures are free.",
+        "title": "SaaS Pricing Page Extractor: Plans, Prices & Limits to JSON input",
+        "example": {
+          "urls": [
+            "https://www.getharvest.com/pricing"
+          ],
+          "discover": true
+        }
+      },
+      "OfficialCompanyRegistriesInput": {
+        "type": "object",
+        "properties": {
+          "queries": {
+            "title": "Companies to look up",
+            "type": "array",
+            "description": "Identifiers or objects. A plain string is auto-detected as a LEI, a French SIREN (9 digits), SIRET (14 digits), or a French VAT number (looked up as a SIREN). Prefixed strings also work: siren:130025265, lei:HWUPKR0MPOU8FGXBT394, FR:130025265, or a name search such as name:US:Apple Inc. (FR, or a GLEIF country such as US, DE, IT). Objects {\"type\":\"name\",\"value\":\"Orange\",\"jurisdiction\":\"FR\"} are still accepted on the platform API. French and LEI lookups work without a key. UK Companies House numbers and VAT-only checks of other EU numbers are not offered.",
+            "items": {}
+          },
+          "enrichLei": {
+            "title": "Look up a LEI on GLEIF",
+            "type": "boolean",
+            "default": true,
+            "description": "When a record has no LEI, search the official GLEIF API by exact legal name and attach the LEI only if exactly one record matches. LEI-only queries always use GLEIF."
+          },
+          "maxCompanies": {
+            "title": "Max companies",
+            "type": "integer",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 5000,
+            "description": "Upper limit of company records processed (and charged) per run."
+          },
+          "maxResultsPerSearch": {
+            "title": "Max results per name search",
+            "type": "integer",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many companies to return for one name search. Each returned company is charged once."
+          },
+          "maxConcurrency": {
+            "title": "Parallel lookups",
+            "type": "integer",
+            "default": 3,
+            "minimum": 1,
+            "maximum": 8,
+            "description": "Queries processed at the same time. Keep this modest: recherche-entreprises is limited to 7 requests per second."
+          },
+          "timeoutSecs": {
+            "title": "Request timeout (seconds)",
+            "type": "integer",
+            "default": 20,
+            "minimum": 5,
+            "maximum": 60,
+            "description": "Maximum time to wait for each official API request, in seconds (5–60). Failed requests are free."
+          },
+          "includeMarkdown": {
+            "title": "Add a Markdown report",
+            "type": "boolean",
+            "default": true,
+            "description": "Short report per company for LLM context windows."
+          },
+          "body": {
+            "title": "Wrapped JSON body (agents)",
+            "type": "string",
+            "description": "Alternative for agents: the whole input as a JSON string, e.g. {\"queries\":[\"130025265\"]}. Direct fields take priority."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "description": "Official company records from France's SIRENE (Annuaire des Entreprises) and GLEIF LEI. Legal name, registration number, status, registered office, activity code, LEI. No directors, no PSC, no emails.",
+        "title": "Official Company Registries: France SIRENE + GLEIF LEI input",
+        "example": {
+          "queries": [
+            "130025265"
+          ]
+        }
+      },
+      "AgentReadinessAuditInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "Websites or page URLs",
+            "type": "array",
+            "description": "Domains (\"example.com\") or full page URLs (a product page tests Product/Offer schema and price visibility). Site-level files (robots.txt, llms.txt, sitemap, /.well-known) are read from the same origin. Duplicates are removed (free). Max 5,000.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "maxConcurrency": {
+            "title": "Websites in parallel",
+            "type": "integer",
+            "description": "1–20. Each website gets about 13 small requests.",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 5
+          },
+          "requestTimeoutSecs": {
+            "title": "Timeout per request (s)",
+            "type": "integer",
+            "description": "5–60 s for the page itself; optional files use at most 10 s.",
+            "minimum": 5,
+            "maximum": 60,
+            "default": 15
+          },
+          "body": {
+            "title": "Body (JSON string)",
+            "type": "string",
+            "description": "Alternative input form: the whole input object as a JSON string, e.g. {\"urls\":[\"example.com\"]}. Fields inside body take priority over top-level fields."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "description": "Can AI crawlers and shopping agents read your site? 20 checks: robots.txt rules for 17 AI and search agents, live bot-wall test, content without JavaScript, noindex, schema.org Product/Offer, llms.txt, sitemap, speed, MCP/OpenAPI. Score 0-100 + fixes.",
+        "title": "AI Agent & AI Search Readiness Audit: llms.txt, Schema input",
+        "example": {
+          "urls": [
+            "llmstxt.org"
+          ]
+        }
+      },
+      "WebBotAuthIdentityMonitorInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Agent domains",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Public agent domains or HTTPS URLs, max 100."
+          },
+          "domain": {
+            "title": "Single domain",
+            "type": "string",
+            "description": "Single public agent domain or HTTPS URL, alternative to domains."
+          },
+          "reportFormats": {
+            "title": "Report formats",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CI report formats included per row; [] disables reports."
+          },
+          "body": {
+            "title": "Body (JSON string)",
+            "type": "string",
+            "description": "Alternative input form: the whole input object as a JSON string, e.g. {\"domains\":[\"example.com\"]}. Fields inside body take priority over top-level fields."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "required": [],
+        "description": "Validate Web Bot Auth identity signals: JWKS/signature directory, agent card, key health, robots Signature-Agent coherence, separated evidence, rotation diff.",
+        "title": "Web Bot Auth Monitor: JWKS, Agent Card, Key Health input",
+        "example": {
+          "domains": [
+            "cloudflare.com"
+          ]
+        }
+      },
+      "McpRemoteConformanceInteropQaInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "MCP endpoint URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Public HTTPS remote MCP endpoints, max 50."
+          },
+          "url": {
+            "title": "Single MCP endpoint URL",
+            "type": "string",
+            "description": "Single public HTTPS remote MCP endpoint, alternative to urls."
+          },
+          "pairs": {
+            "title": "Staging/prod pairs",
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "Staging vs prod endpoint pairs to diff: [{label, stagingUrl, prodUrl}]."
+          },
+          "reportFormats": {
+            "title": "Report formats",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CI report formats included per row; [] disables reports."
+          },
+          "body": {
+            "title": "Body (JSON string)",
+            "type": "string",
+            "description": "Alternative input form: the whole input object as a JSON string, e.g. {\"urls\":[\"https://mcp.deepwiki.com/mcp\"]}. Fields inside body take priority over top-level fields."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "required": [],
+        "description": "Remote MCP conformance QA: handshake, tools/resources/prompts, OAuth discovery, tool-risk annotations, client interop matrix, staging vs prod diff, hashed proof. No tools/call.",
+        "title": "MCP Conformance & Interop QA: Auth, Staging vs Prod input",
+        "example": {
+          "urls": [
+            "https://mcp.deepwiki.com/mcp"
+          ]
+        }
+      },
+      "Erc8004AgentRegistrationValidatorInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Domains",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Domains to check (max 20)"
+          },
+          "urls": {
+            "title": "Direct document URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Direct HTTPS URLs of the document to validate"
+          },
+          "body": {
+            "title": "Wrapper body (advanced)",
+            "type": "string",
+            "description": "Optional JSON string wrapper, e.g. {\"domains\":[\"example.com\"]}"
+          },
+          "contentType": {
+            "title": "Wrapper content type",
+            "type": "string",
+            "description": "Optional, for wrapper input"
+          }
+        },
+        "required": [],
+        "title": "ERC-8004 Agent Registration Validator input",
+        "example": {
+          "domains": [
+            "onchainagentintel.io"
+          ]
+        }
+      },
+      "AgentsMdValidatorInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Domains",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Domains to check (max 20)"
+          },
+          "urls": {
+            "title": "Direct document URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Direct HTTPS URLs of the document to validate"
+          },
+          "body": {
+            "title": "Wrapper body (advanced)",
+            "type": "string",
+            "description": "Optional JSON string wrapper, e.g. {\"domains\":[\"example.com\"]}"
+          },
+          "contentType": {
+            "title": "Wrapper content type",
+            "type": "string",
+            "description": "Optional, for wrapper input"
+          }
+        },
+        "required": [],
+        "title": "AGENTS.md Validator: Coding-Agent Instructions QA input",
+        "example": {
+          "urls": [
+            "https://raw.githubusercontent.com/vercel/next.js/canary/AGENTS.md"
+          ]
+        }
+      },
+      "AgentSkillsDiscoveryInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Domains",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Domains to check (max 20)"
+          },
+          "urls": {
+            "title": "Direct document URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Direct HTTPS URLs of the document to validate"
+          },
+          "body": {
+            "title": "Wrapper body (advanced)",
+            "type": "string",
+            "description": "Optional JSON string wrapper, e.g. {\"domains\":[\"example.com\"]}"
+          },
+          "contentType": {
+            "title": "Wrapper content type",
+            "type": "string",
+            "description": "Optional, for wrapper input"
+          }
+        },
+        "required": [],
+        "title": "Agent Skills Discovery: SKILL.md Index Finder input",
+        "example": {
+          "domains": [
+            "modelcontextprotocol.io"
+          ]
+        }
+      },
+      "McpServerCardValidatorInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Domains",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Domains to check (max 20)"
+          },
+          "urls": {
+            "title": "Direct document URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Direct HTTPS URLs of the document to validate"
+          },
+          "body": {
+            "title": "Wrapper body (advanced)",
+            "type": "string",
+            "description": "Optional JSON string wrapper, e.g. {\"domains\":[\"example.com\"]}"
+          },
+          "contentType": {
+            "title": "Wrapper content type",
+            "type": "string",
+            "description": "Optional, for wrapper input"
+          }
+        },
+        "required": [],
+        "title": "MCP Server Card Validator: .well-known/mcp.json QA input",
+        "example": {
+          "domains": [
+            "supabase.com"
+          ]
+        }
+      },
+      "OauthProtectedResourceValidatorInput": {
+        "type": "object",
+        "properties": {
+          "domains": {
+            "title": "Domains",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Domains to check (max 20)"
+          },
+          "urls": {
+            "title": "Direct document URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Direct HTTPS URLs of the document to validate"
+          },
+          "body": {
+            "title": "Wrapper body (advanced)",
+            "type": "string",
+            "description": "Optional JSON string wrapper, e.g. {\"domains\":[\"example.com\"]}"
+          },
+          "contentType": {
+            "title": "Wrapper content type",
+            "type": "string",
+            "description": "Optional, for wrapper input"
+          }
+        },
+        "required": [],
+        "title": "OAuth Protected Resource Validator for MCP (RFC 9728) input",
+        "example": {
+          "domains": [
+            "api.supabase.com"
+          ]
+        }
+      },
+      "C2paAiDisclosureValidatorInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Public page URLs to check for C2PA/Content Credentials, IPTC digitalSourceType and AI-disclosure signals."
+          },
+          "url": {
+            "title": "Single URL",
+            "type": "string",
+            "description": "Single public page URL, alternative to urls."
+          },
+          "pairs": {
+            "title": "Original/published pairs",
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "Original vs published page pairs to diff: [{label, originalUrl, publishedUrl}]."
+          },
+          "reportFormats": {
+            "title": "Report formats",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CI report formats included per row; [] disables reports."
+          },
+          "body": {
+            "title": "Body (JSON string)",
+            "type": "string",
+            "description": "Alternative input form: the whole input object as a JSON string, e.g. {\"urls\":[\"https://example.com\"]}. Fields inside body take priority over top-level fields."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "required": [],
+        "description": "Detect C2PA/Content Credentials, IPTC digitalSourceType, AI disclosure, manifest links and JSON-LD on public pages; original vs published signal diff.",
+        "title": "C2PA & AI Disclosure Validator: Credentials, IPTC, Diff input",
+        "example": {
+          "urls": [
+            "https://example.com"
+          ]
+        }
+      },
+      "X402PaymentRequirementsVerifierInput": {
+        "type": "object",
+        "properties": {
+          "urls": {
+            "title": "Endpoint URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Endpoint URLs expected to answer HTTP 402 with x402 payment requirements. No payment is sent."
+          },
+          "url": {
+            "title": "Single endpoint URL",
+            "type": "string",
+            "description": "Single endpoint URL, alternative to urls."
+          },
+          "method": {
+            "title": "Method",
+            "type": "string",
+            "default": "GET",
+            "description": "HTTP method used for the unpaid probe request (default GET)."
+          },
+          "expected": {
+            "title": "Expected requirements",
+            "type": "object",
+            "description": "Expected payment requirements to compare against the observed 402: {scheme, network, asset, payTo, maxAmountRequired}."
+          },
+          "expectedByUrl": {
+            "title": "Expected by URL",
+            "type": "object",
+            "description": "Map of endpoint URL to its expected payment requirements, same shape as expected."
+          },
+          "reportFormats": {
+            "title": "Report formats",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CI report formats included per row; [] disables reports."
+          },
+          "body": {
+            "title": "Body (JSON string)",
+            "type": "string",
+            "description": "Alternative input form: the whole input object as a JSON string, e.g. {\"urls\":[\"https://example.com\"],\"method\":\"POST\"}. Fields inside body take priority over top-level fields."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "required": [],
+        "description": "Verify unpaid x402 responses: accepts, scheme, CAIP-2 network, asset, payTo, amount USD estimate, Bazaar extension, well-known discovery, expected vs observed. No payment sent.",
+        "title": "x402 Payment Verifier: 402, Bazaar, Expected vs Observed input",
+        "example": {
+          "urls": [
+            "https://api.xsi-ai.com/v1/domain-rdap"
+          ],
+          "method": "GET"
+        }
+      },
+      "AgentToolSchemaLinterInput": {
+        "type": "object",
+        "properties": {
+          "tools": {
+            "title": "Tools",
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "Tool definitions to lint, e.g. [{name, description, inputSchema}] in MCP/OpenAI/Anthropic/Gemini shapes."
+          },
+          "urls": {
+            "title": "Public JSON URLs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Public JSON URLs serving tool definitions to fetch and lint."
+          },
+          "reportFormats": {
+            "title": "Report formats",
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CI report formats included per row; [] disables reports."
+          },
+          "body": {
+            "title": "Body (JSON string)",
+            "type": "string",
+            "description": "Alternative input form: the whole input object as a JSON string, e.g. {\"tools\":[{\"name\":\"search\",\"description\":\"Search.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{}}}]}. Fields inside body take priority over top-level fields."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "required": [],
+        "description": "Lint MCP/OpenAI/Anthropic/Gemini tool schemas recursively: strict mode, descriptions, defaults, sensitive params, token footprint, per-provider verdicts and fixes.",
+        "title": "Agent Tool Schema Linter: Strict, MCP, Anthropic, Gemini input",
+        "example": {
+          "tools": [
+            {
+              "name": "search_docs",
+              "description": "Search public documentation by query.",
+              "inputSchema": {
+                "type": "object",
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "description": "Search query"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "additionalProperties": false
+              }
+            }
+          ]
+        }
+      },
+      "McpToolChangeMonitorInput": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "title": "Mode",
+            "type": "string",
+            "enum": [
+              "tools",
+              "skills"
+            ],
+            "description": "Leave empty to pick automatically: skills mode when only skill sources are given, otherwise tools mode."
+          },
+          "mcpUrls": {
+            "title": "MCP endpoints to watch",
+            "type": "array",
+            "description": "Public https:// Streamable HTTP MCP endpoints (e.g. https://example.com/mcp). Private and local addresses are refused.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "serverNames": {
+            "title": "Official MCP Registry names",
+            "type": "array",
+            "description": "Registry names such as io.github.owner/server; the public remote endpoint is looked up for you (free).",
+            "items": {
+              "type": "string"
+            }
+          },
+          "onlyChanges": {
+            "title": "Only output servers that changed",
+            "type": "boolean",
+            "default": false,
+            "description": "Hide baseline and unchanged rows. Tools mode: every successful check is still charged, because the snapshot is updated. Skills mode: unchanged skills are free. Servers that went down and skills that were removed are always shown (free)."
+          },
+          "minSeverity": {
+            "title": "Minimum severity to output (with only-changes)",
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ],
+            "default": "low",
+            "description": "Used with \"Only output servers that changed\"."
+          },
+          "stateStore": {
+            "title": "Snapshot store name",
+            "type": "string",
+            "description": "Named key-value store keeping the last snapshot of each server or skill. Use one name per monitor. Default: mcp-tool-monitor-state (tools mode), skill-audit-state (skills mode)."
+          },
+          "resetState": {
+            "title": "Start a new baseline",
+            "type": "boolean",
+            "default": false,
+            "description": "Ignore stored snapshots and take a new baseline (skills are then charged as new audits)."
+          },
+          "includeSnapshot": {
+            "title": "Include the full snapshot",
+            "type": "boolean",
+            "default": false,
+            "description": "Adds every tool's description, parameters and annotations to the row."
+          },
+          "includeMarkdown": {
+            "title": "Include a Markdown report",
+            "type": "boolean",
+            "default": true,
+            "description": "A short change report an agent or a human can read."
+          },
+          "timeoutSecs": {
+            "title": "Timeout per MCP request (seconds)",
+            "type": "integer",
+            "default": 15,
+            "minimum": 3,
+            "maximum": 60,
+            "description": "Time allowed for each request (MCP request or file download)."
+          },
+          "maxConcurrency": {
+            "title": "Servers or skills in parallel",
+            "type": "integer",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 20,
+            "description": "How many servers or skills are processed at the same time."
+          },
+          "maxServers": {
+            "title": "Max servers",
+            "type": "integer",
+            "default": 500,
+            "minimum": 1,
+            "maximum": 10000,
+            "description": "Tools mode. Your Maximum cost per run is always respected too."
+          },
+          "skillUrls": {
+            "title": "Skill sources (GitHub or SKILL.md URLs)",
+            "type": "array",
+            "description": "Public https:// URLs: a GitHub repository (every SKILL.md in it), a GitHub folder (/tree/<branch>/<path>), a SKILL.md on GitHub (/blob/ or raw.githubusercontent.com), or any public SKILL.md URL. Content is only read and pattern-matched, never executed.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "maxSkills": {
+            "title": "Max skills",
+            "type": "integer",
+            "default": 200,
+            "minimum": 1,
+            "maximum": 5000,
+            "description": "Skills mode: cap on skills processed per run. Your Maximum cost per run is always respected too."
+          },
+          "maxFilesPerSkill": {
+            "title": "Max files read per skill",
+            "type": "integer",
+            "default": 80,
+            "minimum": 1,
+            "maximum": 500,
+            "description": "Text files read per skill (SKILL.md first, then scripts, then docs). Other files are still listed and hashed for change detection."
+          },
+          "maxFileKb": {
+            "title": "Max file size read (KB)",
+            "type": "integer",
+            "default": 256,
+            "minimum": 16,
+            "maximum": 2048,
+            "description": "Larger files are listed and hashed but not read."
+          },
+          "githubToken": {
+            "title": "GitHub token (optional)",
+            "type": "string",
+            "description": "Optional read-only GitHub token to raise GitHub API limits. Without it, the public API is used and the repository archive is read if the API is rate-limited. Only sent to api.github.com."
+          },
+          "body": {
+            "title": "Agent wrapper (optional)",
+            "type": "string",
+            "description": "Optional: the whole input as a JSON string, e.g. {\"mode\":\"tools\",\"mcpUrls\":[\"https://example.com/mcp\"]}. Direct fields take priority."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "description": "Watch MCP servers for tool changes, rug-pulls and tool-poisoning flags. Audit public Agent Skills (SKILL.md on GitHub or any URL) for risky patterns and alert when a skill changes. Unchanged skills and failed sources are free.",
+        "title": "MCP Tool Change & Agent Skills Security Monitor input",
+        "example": {
+          "mode": "skills",
+          "skillUrls": [
+            "https://github.com/anthropics/skills/tree/main/skills/pdf"
+          ]
+        }
+      },
+      "OpenapiSpecFinderDiffInput": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "title": "Mode",
+            "type": "string",
+            "enum": [
+              "find",
+              "compare"
+            ],
+            "description": "find: look for the OpenAPI/Swagger spec of each target and compare it with the previous run (event \"spec\"). compare: compare two specs you provide, base vs head (event \"comparison\")."
+          },
+          "targets": {
+            "title": "Domains or URLs (mode: find)",
+            "type": "array",
+            "description": "API domains (petstore3.swagger.io), docs pages or direct spec URLs (https://example.com/openapi.json). The Actor looks for an OpenAPI/Swagger spec at well-known paths, in the Link header and in public docs pages, then on api.<domain>.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "baseSpec": {
+            "title": "Base spec (mode: compare)",
+            "type": "string",
+            "description": "The OLD spec: a public http(s) URL to an OpenAPI 2/3.x or Swagger JSON/YAML file, or the spec pasted as JSON or YAML text. Fetched URLs respect robots.txt."
+          },
+          "headSpec": {
+            "title": "Head spec (mode: compare)",
+            "type": "string",
+            "description": "The NEW spec to check against the base: a public http(s) URL or pasted JSON/YAML text. Changes are reported from base to head."
+          },
+          "comparisons": {
+            "title": "Several comparisons (mode: compare)",
+            "type": "array",
+            "description": "Optional list of { \"label\": \"my-api\", \"base\": <URL or JSON/YAML text or spec object>, \"head\": <URL or text or object> } to compare several pairs in one run. Each successful comparison is one charged event; failures are free.",
+            "items": {}
+          },
+          "strict": {
+            "title": "Strict breaking-change rules (mode: compare)",
+            "type": "boolean",
+            "default": true,
+            "description": "Default true. On: removed parameters, removed request properties and removed non-success responses count as breaking. Off: they stay non-breaking warnings. Type changes, newly required fields and removed 2xx responses are always breaking."
+          },
+          "maxChanges": {
+            "title": "Max changes per comparison (mode: compare)",
+            "type": "integer",
+            "default": 500,
+            "minimum": 1,
+            "maximum": 5000,
+            "description": "Upper limit of change entries listed per comparison (1-5,000). Counts always cover every change; breaking changes are listed first."
+          },
+          "maxComparisons": {
+            "title": "Max comparisons (mode: compare)",
+            "type": "integer",
+            "default": 20,
+            "minimum": 1,
+            "maximum": 500,
+            "description": "Upper limit of comparisons processed in one run (1-500)."
+          },
+          "diff": {
+            "title": "Compare with the previous run",
+            "type": "boolean",
+            "default": true,
+            "description": "Keep a compact snapshot of each spec in the state store and report breaking, warning and info changes on the next run."
+          },
+          "toolFormat": {
+            "title": "Agent tool definitions",
+            "type": "string",
+            "enum": [
+              "none",
+              "mcp",
+              "openai",
+              "anthropic"
+            ],
+            "default": "none",
+            "description": "Also output one tool definition per API operation, with a JSON Schema of its path/query parameters and body, plus HTTP metadata (method, path, base URL, read-only/destructive, auth). Descriptions are cleaned and instruction-like text is flagged."
+          },
+          "maxTools": {
+            "title": "Max tools per spec",
+            "type": "integer",
+            "default": 200,
+            "minimum": 1,
+            "maximum": 1000,
+            "description": "Upper limit of tool definitions per spec (1-1,000). Large APIs have thousands of operations; agents work better with a few hundred."
+          },
+          "onlyChanges": {
+            "title": "Only output specs that changed",
+            "type": "boolean",
+            "default": false,
+            "description": "Hide baseline and unchanged rows (every spec found is still charged because its snapshot is updated). Use with a schedule for alerts."
+          },
+          "onlyBreaking": {
+            "title": "Only output specs with breaking changes",
+            "type": "boolean",
+            "default": false,
+            "description": "Hide specs that have no breaking change (still charged)."
+          },
+          "stateStore": {
+            "title": "State store name",
+            "type": "string",
+            "default": "openapi-spec-diff-state",
+            "description": "Named key-value store that keeps spec snapshots between runs. Use a different name per project."
+          },
+          "resetState": {
+            "title": "Reset baselines",
+            "type": "boolean",
+            "default": false,
+            "description": "Ignore saved snapshots and treat this run as a fresh baseline for every spec."
+          },
+          "maxTargets": {
+            "title": "Max targets",
+            "type": "integer",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 5000,
+            "description": "Upper limit of targets processed in one run (1-5,000)."
+          },
+          "maxConcurrency": {
+            "title": "Parallel targets",
+            "type": "integer",
+            "default": 3,
+            "minimum": 1,
+            "maximum": 10,
+            "description": "How many targets are processed in parallel (1-10). Requests to one host are always sequential."
+          },
+          "timeoutSecs": {
+            "title": "Request timeout (seconds)",
+            "type": "integer",
+            "default": 15,
+            "minimum": 5,
+            "maximum": 60,
+            "description": "Maximum wait time for each HTTP request, in seconds (5-60)."
+          },
+          "maxSpecMb": {
+            "title": "Max spec size (MB)",
+            "type": "integer",
+            "default": 8,
+            "minimum": 1,
+            "maximum": 20,
+            "description": "Specs larger than this are skipped for free (1-20 MB)."
+          },
+          "includeMarkdown": {
+            "title": "Add a Markdown report",
+            "type": "boolean",
+            "default": true,
+            "description": "Short report per spec for LLM context windows and Slack messages."
+          },
+          "body": {
+            "title": "Body (agent wrapper)",
+            "type": "string",
+            "description": "Optional JSON string wrapper used by some agent gateways, e.g. {\"body\": \"{\\\"mode\\\": \\\"find\\\", \\\"targets\\\": [...]}\"} . Direct fields take priority."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Content type for the body form, e.g. application/json."
+          }
+        },
+        "description": "Find the OpenAPI/Swagger spec of any API domain, or compare two specs directly: breaking vs non-breaking changes. MCP / OpenAI / Anthropic tool definitions.",
+        "title": "OpenAPI Spec Finder & Breaking-Change Diff + Agent Tools input",
+        "example": {
+          "mode": "compare",
+          "baseSpec": "https://raw.githubusercontent.com/swagger-api/swagger-petstore/swagger-petstore-v3-1.0.3/src/main/resources/openapi.yaml",
+          "headSpec": "https://raw.githubusercontent.com/swagger-api/swagger-petstore/swagger-petstore-v3-1.0.29/src/main/resources/openapi.yaml",
+          "strict": true
+        }
+      },
+      "FederalRegisterEcfrForAgentsInput": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "title": "What to look up",
+            "type": "string",
+            "description": "Official source and operation. search_federal_register looks up published documents (terms, agencies, type, dates, optional CFR title/part). get_federal_register_documents fetches specific document numbers. public_inspection returns the current public inspection list, or specific public-inspection document numbers if you provide them. eCFR actions read the in-force (or dated) Code of Federal Regulations: all titles, one title's structure, the full text of a part or section, or a section search. regulations.gov comments are not available (that API requires a key).",
+            "enum": [
+              "search_federal_register",
+              "get_federal_register_documents",
+              "public_inspection",
+              "ecfr_titles",
+              "ecfr_structure",
+              "ecfr_text",
+              "ecfr_search"
+            ]
+          },
+          "query": {
+            "title": "Search terms",
+            "type": "string",
+            "description": "Terms for a Federal Register document search, or for an eCFR section search. With terms, results rank by relevance by default (see sortOrder). Leave empty on a Federal Register search to receive the newest documents (still limited by maxRecords). Required for eCFR search."
+          },
+          "sortOrder": {
+            "title": "Federal Register sort order",
+            "type": "string",
+            "description": "How Federal Register search results are ranked. Default: relevance (best match first) when you provide search terms, newest when the query is empty. Choose newest for monitoring (for example with publicationDateGte) to get the most recent matching documents first, or oldest for chronological order. relevance with an empty query falls back to newest.",
+            "enum": [
+              "relevance",
+              "newest",
+              "oldest"
+            ]
+          },
+          "agencies": {
+            "title": "Federal Register agencies",
+            "type": "array",
+            "description": "Optional Federal Register agency slugs (for example environmental-protection-agency, federal-reserve-system). Used only for document search.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "documentTypes": {
+            "title": "Federal Register document types",
+            "type": "array",
+            "description": "Optional type filter for document search. Official API values: RULE, PRORULE, NOTICE, PRESDOCU.",
+            "items": {
+              "type": "string",
+              "enum": [
+                "RULE",
+                "PRORULE",
+                "NOTICE",
+                "PRESDOCU"
+              ]
+            }
+          },
+          "publicationDateGte": {
+            "title": "Published on or after (YYYY-MM-DD)",
+            "type": "string",
+            "description": "Optional lower bound on the Federal Register publication date (newest-only searches). Example: 2026-01-01."
+          },
+          "publicationDateLte": {
+            "title": "Published on or before (YYYY-MM-DD)",
+            "type": "string",
+            "description": "Optional upper bound on the Federal Register publication date."
+          },
+          "cfrTitle": {
+            "title": "CFR title filter (Federal Register search)",
+            "type": "integer",
+            "description": "Optional Federal Register search filter: documents that cite this CFR title (1–50).",
+            "minimum": 1,
+            "maximum": 50
+          },
+          "cfrPart": {
+            "title": "CFR part filter (Federal Register search)",
+            "type": "string",
+            "description": "Optional Federal Register search filter: documents that cite this CFR part (used with cfrTitle). Example: 226."
+          },
+          "documentNumbers": {
+            "title": "Document numbers",
+            "type": "array",
+            "description": "Federal Register or public-inspection document numbers (for example 2026-24346). Required for get_federal_register_documents. Optional for public_inspection; if omitted, the current public inspection list is returned.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ecfrTitle": {
+            "title": "eCFR title (1–50)",
+            "type": "integer",
+            "description": "CFR title number. Required for eCFR structure and eCFR full text. Example: 1 (General Provisions) or 12 (Banks and Banking).",
+            "minimum": 1,
+            "maximum": 50
+          },
+          "ecfrPart": {
+            "title": "eCFR part",
+            "type": "string",
+            "description": "CFR part for full text (for example 1 or 226). Optional on structure: if set, sections of that part are included. Required for full text unless you provide a section."
+          },
+          "ecfrSection": {
+            "title": "eCFR section",
+            "type": "string",
+            "description": "CFR section for full text (for example 1.1 or 226.1). If both part and section are set, the official API returns that section."
+          },
+          "ecfrDate": {
+            "title": "eCFR version date (YYYY-MM-DD)",
+            "type": "string",
+            "description": "Optional eCFR version date. If omitted, the official titles list is used and the title's up_to_date_as_of date is taken. There is no 'current' alias on the official full-text API. Also used as the optional date filter on an eCFR search."
+          },
+          "includeFullText": {
+            "title": "Fetch Federal Register / public inspection full text",
+            "type": "boolean",
+            "description": "When true, each Federal Register or public-inspection row also fetches the official raw_text_url and puts a clean Markdown body in text (truncated at 80,000 characters). Default false: the Markdown card uses the official abstract (or excerpts). eCFR full text always includes the body.",
+            "default": false
+          },
+          "includeMarkdown": {
+            "title": "Include a Markdown card",
+            "type": "boolean",
+            "description": "Add a markdown field on each row, with official text or abstract, stable metadata and the required credit. Recommended for agents.",
+            "default": true
+          },
+          "maxRecords": {
+            "title": "Max records charged",
+            "type": "integer",
+            "description": "Maximum successful records to return and charge in this run. Extra official hits are skipped (not charged). Default 10, maximum 100. Titles catalog and one title structure still count as one record each.",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 100
+          },
+          "body": {
+            "title": "JSON body (alternative)",
+            "type": "string",
+            "description": "Alternative input format: the same fields as a JSON string, e.g. {\"action\":\"search_federal_register\",\"query\":\"truth in lending\",\"maxRecords\":1}. Direct fields take priority."
+          },
+          "contentType": {
+            "title": "Content type",
+            "type": "string",
+            "description": "Ignored; accepted for API clients that wrap the input in body/contentType."
+          }
+        },
+        "description": "Official US Federal Register documents and in-force eCFR sections as JSON and clean Markdown for AI agents. No API key. Credit NARA / OFR; not affiliated; not legal advice. The official legal edition is on govinfo.gov. US federal only.",
+        "title": "Federal Register and eCFR for AI Agents input",
+        "example": {
+          "action": "search_federal_register",
+          "query": "truth in lending",
+          "documentTypes": [
+            "RULE"
+          ],
+          "publicationDateGte": "2026-01-01",
+          "maxRecords": 1,
+          "includeMarkdown": true,
+          "includeFullText": false
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "apifyToken": []
+    }
+  ],
+  "externalDocs": {
+    "description": "XSI-Ai",
+    "url": "https://xsi-ai.com"
+  }
+}
